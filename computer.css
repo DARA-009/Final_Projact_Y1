@@ -1,0 +1,25 @@
+.service .box1 {
+  flex: 1;
+  height: 120px;
+  background-color: #f1b1b1;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 15px;
+  box-shadow: rgba(0, 0, 0, 0.16) 0px 3px 6px, rgba(0, 0, 0, 0.23) 0px 3px 6px;
+  transition: transform 0.3s;
+  a {
+    text-decoration: none;
+    color: red;
+  }
+}
+.service .box1:hover {
+  transform: translateY(-5px);
+}
+.category1{
+    color: red;
+    font-size: 15px;
+}

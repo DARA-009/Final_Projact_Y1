@@ -1,0 +1,683 @@
+<!DOCTYPE html>
+<html lang="km">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Us</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro:wght@400;600&family=Moul&display=swap"
+      rel="stylesheet" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css" />
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Poppins";
+      }
+
+      .home {
+        width: 80%;
+        height: auto;
+        margin: auto;
+
+        background: rgb(255, 255, 255);
+        box-shadow: 0 15px 30px rgba(67, 97, 238, 0.15);
+      }
+      .contact-container {
+        padding: 25px;
+        margin: auto;
+        overflow: hidden;
+        max-width: 1200px;
+        width: 100%;
+        animation: fadeInUp 0.8s ease both;
+        padding: 40px 35px;
+        display: flex;
+        flex-direction: column;
+      }
+      .container1 {
+        max-width: 1350px;
+        width: 100%;
+        background: rgb(255, 255, 255);
+        /* box-shadow: 0 15px 30px rgba(67, 97, 238, 0.15); */
+
+        /* box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08); */
+        /* overflow: hidden;
+        display: flex;
+        margin: auto; */
+      }
+
+      /* Profile Section */
+      .profile-section {
+        flex: 1;
+        /* background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%); */
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        /* padding: 30px 20px; */
+      }
+
+      .profile-pic {
+        width: 200px;
+        height: 200px;
+        border-radius: 50%;
+        border: 4px solid rgba(255, 255, 255, 0.3);
+        overflow: hidden;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+      }
+
+      .profile-pic img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+
+      /* About Me Section */
+      .about-section {
+        flex: 1.5;
+        padding: 30px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+      }
+
+      .section-title {
+        font-size: 26px;
+        color: #2c3e50;
+        margin-bottom: 15px;
+        position: relative;
+      }
+
+      .section-title:after {
+        content: "";
+        position: absolute;
+        left: 0;
+        bottom: -8px;
+        width: 50px;
+        height: 3px;
+        background: linear-gradient(to right, #6a11cb, #2575fc);
+        border-radius: 2px;
+      }
+
+      .about-text {
+        color: #555;
+        font-size: 15px;
+        line-height: 1.6;
+        /* margin-bottom: 15px; */
+        text-align: center;
+      }
+
+      @keyframes fadeInUp {
+        from {
+          opacity: 0;
+          transform: translateY(25px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      .contact-right h2 {
+        font-family: "Poppins", sans-serif;
+        font-size: 20px;
+        margin-bottom: 25px;
+        position: relative;
+        text-align: center;
+        color: #333;
+      }
+
+      .contact-right h2::after {
+        content: "";
+
+        position: absolute;
+        bottom: -8px;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 80px;
+        height: 4px;
+        background: #4361ee;
+        border-radius: 3px;
+      }
+
+      .hours-container {
+        margin-bottom: 25px;
+      }
+
+      .hours-item {
+        /* background-color: #8fb3d7; */
+        display: flex;
+        justify-content: space-between;
+        padding: 12px 0;
+        border-bottom: 1px solid #eee;
+        font-size: 15px;
+        transition: background-color 0.2s;
+      }
+
+      .hours-item:hover {
+        background-color: #e3d3d3;
+        border-radius: 5px;
+        /* padding: 0px 10px; */
+      }
+
+      .day {
+        font-family: "Poppins" cursive;
+        color: #333;
+      }
+
+      .hours {
+        color: #4361ee;
+        font-weight: 600;
+      }
+
+      .closed {
+        color: #ff6b6b;
+        font-weight: 600;
+      }
+
+      .map-link {
+        display: inline-flex;
+        align-items: center;
+        margin-top: 15px;
+        padding: 5px 30px;
+        background: #ee4343;
+        color: white;
+        border-radius: 40px;
+        text-decoration: none;
+        font-family: "Poppins", cursive;
+        font-size: 15px;
+        transition: 0.3s;
+        align-self: center;
+        box-shadow: 0 4px 10px rgba(67, 97, 238, 0.3);
+      }
+
+      .map-link i {
+        margin-right: 8px;
+      }
+
+      .map-link:hover {
+        background: #a30c0c;
+        box-shadow: 0 6px 15px rgba(58, 12, 163, 0.4);
+        transform: translateY(-2px);
+      }
+
+      .contact-form {
+        margin-top: 30px;
+        background: #f8f9ff;
+        padding: 25px;
+        border-radius: 12px;
+        box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+      }
+
+      .contact-form h3 {
+        font-family: "Poppins", cursive;
+        margin-bottom: 15px;
+        color: #333;
+      }
+
+      .form-group {
+        margin-bottom: 15px;
+      }
+
+      .form-group label {
+        display: block;
+        margin-bottom: 5px;
+        font-weight: 600;
+        color: #333;
+        font-size: 14px;
+      }
+
+      .form-group input,
+      .form-group textarea,
+      .form-group select {
+        width: 100%;
+        padding: 12px 15px;
+        border: 1px solid #ddd;
+        border-radius: 8px;
+        font-size: 14px;
+        transition: border-color 0.3s, box-shadow 0.3s;
+      }
+
+      .form-group input:focus,
+      .form-group textarea:focus,
+      .form-group select:focus {
+        outline: none;
+        border-color: #4361ee;
+        box-shadow: 0 0 0 3px rgba(67, 97, 238, 0.2);
+      }
+
+      .submit-btn {
+        background: #4361ee;
+        color: white;
+        border: none;
+        padding: 12px 25px;
+        border-radius: 8px;
+        font-family: "Poppins", cursive;
+        font-size: 15px;
+        cursor: pointer;
+        transition: 0.3s;
+        box-shadow: 0 4px 10px rgba(67, 97, 238, 0.3);
+        width: 100%;
+      }
+
+      .submit-btn:hover {
+        background: #3a0ca3;
+        transform: translateY(-2px);
+        box-shadow: 0 6px 15px rgba(58, 12, 163, 0.4);
+      }
+
+      .additional-sections {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+        margin-top: 30px;
+      }
+
+      .section {
+        flex: 1;
+        min-width: 250px;
+        background: #f8f9ff;
+        padding: 20px;
+        border-radius: 12px;
+        box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+      }
+
+      .section h3 {
+        font-family: "Poppins", cursive;
+        margin-bottom: 15px;
+        color: #333;
+        display: flex;
+        align-items: center;
+      }
+
+      .section h3 i {
+        margin-right: 10px;
+        color: #ee4343;
+      }
+
+      .section p {
+        font-size: 14px;
+        line-height: 1.6;
+        color: #555;
+      }
+
+      .service-list {
+        list-style-type: none;
+      }
+      .social-icons1 {
+        display: flex; /* flex container for all icons */
+        justify-content: space-between; /* distribute icons evenly */
+        align-items: center; /* vertical alignment */
+        width: 30%; /* total width of all icons */
+        margin: auto; /* center the container */
+        padding-top: 25px;
+      }
+
+      .social-icon1 {
+        width: 50px; /* size of each icon */
+        height: 50px;
+        border-radius: 50%;
+        /* background: #ee4343; */
+        display: flex; /* center icon inside circle */
+        justify-content: center;
+        align-items: center;
+        font-size: 20px;
+        transition: 0.3s;
+        text-decoration: none;
+        color: rgb(0, 0, 0);
+      }
+
+      .social-icon1:hover {
+        /* background: #a30c0c; */
+        transform: translateY(-3px) scale(1.1);
+        /* box-shadow: 0 5px 15px rgba(58, 12, 163, 0.4); */
+      }
+
+      .service-list li {
+        padding: 8px 0;
+        border-bottom: 1px solid #eee;
+        display: flex;
+        align-items: center;
+      }
+
+      .service-list li:last-child {
+        border-bottom: none;
+      }
+
+      .service-list li i {
+        color: #4361ee;
+        margin-right: 10px;
+      }
+
+      .note {
+        margin-top: 25px;
+        background: #f8f9ff;
+        border-left: 4px solid #ee4343;
+        padding: 18px;
+        border-radius: 10px;
+        color: #555;
+        font-size: 14px;
+        line-height: 1.6;
+        box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+      }
+
+      .map {
+        margin-top: 25px;
+        border-radius: 12px;
+        overflow: hidden;
+        box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+        display: flex;
+      }
+
+      .map iframe {
+        width: 100%;
+        height: 100%;
+        min-height: 250px;
+        border: 0;
+      }
+
+      @media (max-width: 480px) {
+        .contact-container {
+          padding: 25px 20px;
+        }
+
+        .social-icon {
+          width: 70px;
+          height: 40px;
+
+          border-radius: 50%;
+
+          align-items: center;
+          font-size: 20px;
+          /* background: #4361ee; */
+          color: rgb(0, 0, 0);
+          text-decoration: none;
+          transition: 0.3s;
+        }
+        .more {
+          display: flex;
+          justify-content: center;
+          gap: 20px;
+        }
+        .social-icon:hover {
+          /* background: #a30c0c; */
+          transform: translateY(-3px) scale(1.1);
+          /* box-shadow: 0 5px 15px rgba(58, 12, 163, 0.4); */
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <nav class="top-nav">
+      <div class="nav-center">
+        <ul>
+          <li>
+            <i class="fa-solid fa-location-dot"></i> 023 Main Street, Phnom Penh
+            CAM
+          </li>
+          <hr />
+          <li><i class="fa-solid fa-phone"></i> +885 8899 44 088</li>
+        </ul>
+        <ul class="social-icons">
+          <li>
+            <a href="#"><i class="bi bi-search"></i></a>
+          </li>
+          <li>
+            <a href="#"><i class="fa-solid fa-cart-shopping"></i></a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <header class="header">
+      <a href="#"><img src="navbar/Logo.png" width="120px" alt="Logo" /></a>
+
+      <input type="checkbox" id="menu-toggle" style="display: none" />
+      <label for="menu-toggle" class="icon">
+        <i class="bi bi-list" id="open"></i>
+        <i class="fa-solid fa-xmark" id="cloce"></i>
+      </label>
+
+      <nav class="navbar">
+        <div class="menu">
+          <a href="./index.html">Home</a>
+          <a href="./computer.html">Computer</a>
+          <a href="./phone.html">Phone</a>
+          <a href="./tablet.html">Tablet</a>
+          <a href="./other.html">Others</a>
+          <a href="./Contact.html">Contact</a>
+        </div>
+        <div class="navbar-actions">
+          <a href="#"><i class="bi bi-search"></i></a>
+          <a href="login.html"><i class="fa-solid fa-user"></i></a>
+        </div>
+      </nav>
+    </header>
+
+    <div class="home">
+      <div class="contact-container contact-right">
+        <h2>Operating Hours</h2>
+
+        <div class="hours-container">
+          <div class="hours-item">
+            <span class="day">Monday - Friday</span>
+            <span class="hours">8:00 AM - 6:00 PM</span>
+          </div>
+          <div class="hours-item">
+            <span class="day">Saturday</span>
+            <span class="hours">8:00 AM - 12:00 PM</span>
+          </div>
+          <div class="hours-item">
+            <span class="day">Sunday</span>
+            <span class="closed">Closed</span>
+          </div>
+        </div>
+        <div class="container1">
+          <!-- Profile Section -->
+          <div class="profile-section">
+            <h2 class="section-title">About Us</h2>
+            <div class="profile-pic">
+              <img src="./logo/me.png" alt="" />
+            </div>
+          </div>
+
+          <!-- About Me Section -->
+          <div class="about-section">
+            <p class="about-text">
+              I'm Chhoeurn Dara <br />
+              Our store is a supplier of various electronic products such as
+              phones, computers, tablets, and home appliances. We aim to provide
+              high-quality products at reasonable prices, along with excellent
+              after-sales service.
+            </p>
+          </div>
+        </div>
+
+        <a href="#" class="map-link">Contact Us</a>
+        <div class="social-icons1 more">
+          <a href="https://web.facebook.com/brora.single.370" class="social-icon1"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://t.me/raxra25" class="social-icon1"><i class="fab fa-telegram"></i></a>
+          <a href="https://www.tiktok.com/@tocky268" class="social-icon1"><i class="fab fa-tiktok"></i></a>
+          <a href="#" class="social-icon1"><i class="fab fa-instagram"></i></a>
+        </div>
+        <div class="contact-form">
+          <h3>Ask a Question</h3>
+          <form action="#" method="POST">
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="Enter name"
+                required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="Enter email"
+                required />
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <select id="subject" name="subject" required>
+                <option value="">salete</option>
+                <option value="support">Customer Service</option>
+                <option value="sales">Sales</option>
+                <option value="technical">Technical Issue</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="3"
+                placeholder="Enter your Message"
+                required></textarea>
+            </div>
+            <button type="submit" class="submit-btn">Send Message</button>
+          </form>
+        </div>
+
+        <div class="additional-sections">
+          <div class="section">
+            <h3><i class="fas fa-shipping-fast"></i> Delivery</h3>
+            <p>
+              We provide fast and reliable delivery to all locations throughout
+              Cambodia.
+            </p>
+            <ul class="service-list">
+              <li>
+                <i class="fas fa-check"></i>
+                Free delivery for orders over $50
+              </li>
+              <li>
+                <i class="fas fa-check"></i> Express delivery within 24 hours
+              </li>
+              <li><i class="fas fa-check"></i> Online order tracking</li>
+            </ul>
+          </div>
+
+          <div class="section">
+            <h3><i class="fas fa-headset"></i> Customer Service</h3>
+            <p>
+              Our customer service team is available to help resolve any issues
+              you may have.
+            </p>
+            <ul class="service-list">
+              <li><i class="fas fa-check"></i> 24/7 phone support</li>
+              <li><i class="fas fa-check"></i> Email and chat support</li>
+              <li><i class="fas fa-check"></i> 1-year product warranty</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="note">
+          <strong>Note:</strong> Customer service is available during working
+          hours. Please send an email for urgent issues outside business hours.
+          We also provide 24/7 online technical support for inquiries.
+        </div>
+
+        <div class="map">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3919.467479308935!2d104.88917817490564!3d11.54788658867898!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x310950e28f5c5953%3A0xd3bbf6633b7d9d!2zUGhub20gUGVuaA!5e0!3m2!1sen!2skh!4v1695805508332!5m2!1sen!2skh"
+            allowfullscreen=""
+            loading="lazy">
+          </iframe>
+        </div>
+      </div>
+    </div>
+    <marquee
+      class="scro"
+      behavior="fly"
+      scrolla
+      direction=""
+      onmouseover="this.stop();"
+      onmouseout="this.start();"
+      style="background-color: rgb(254, 86, 86)"
+      ><h3
+        style="
+          height: 40px;
+          margin-top: 5px;
+          color: rgb(255, 255, 255);
+          font-family: Khmer OS Koulen, Segoe UI Variable Text;
+        ">
+        Created by student Chhoeun Dara | Teacher Ri Visan of SETEC
+        Institute | Web Development I | SW4 Group | 1st Year | Semester 2 | 23rd
+        Generation | Projact E-commerce final
+      </h3>
+    </marquee>
+     <a class="scroll-top" href="#top">
+      <img src="./image/top.png" width="50" height="50" alt="Back to top" />
+    </a>
+    <footer>
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-section">
+            <h3>About Us</h3>
+            <p>
+              TechShop is a leading provider of high-quality electronics and
+              tech products at competitive prices.
+            </p>
+            <p>
+              We are committed to offering the best products with excellent
+              customer service.
+            </p>
+          </div>
+          <div class="footer-section">
+            <h3>Quick Links</h3>
+            <ul>
+              <li><a href="#">Home</a></li>
+              <li><a href="#">Products</a></li>
+              <li><a href="#">Special Offers</a></li>
+              <li><a href="#">Terms & Conditions</a></li>
+              <li><a href="#">Privacy Policy</a></li>
+            </ul>
+          </div>
+          <div class="footer-section">
+            <h3>Contact Info</h3>
+            <p>
+              <i class="fas fa-map-marker-alt"></i> 023 Main Street, Phnom Penh,
+              Cambodia
+            </p>
+            <p><i class="fas fa-phone"></i> +885 8899 44 088</p>
+            <p><i class="fas fa-envelope"></i> info@techshop.com</p>
+          </div>
+          <div class="footer-section">
+            <h3>Follow Us</h3>
+            <div style="display: flex; gap: 15px; font-size: 20px">
+              <a href="#" style="color: white"
+                ><i class="fab fa-facebook"></i
+              ></a>
+              <a href="#" style="color: white"
+                ><i class="fab fa-twitter"></i
+              ></a>
+              <a href="#" style="color: white"
+                ><i class="fab fa-instagram"></i
+              ></a>
+              <a href="#" style="color: white"
+                ><i class="fab fa-youtube"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2025 E-commerce. All Rights Reserved.</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

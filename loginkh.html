@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro:wght@400;600&family=Moul&display=swap"
+      rel="stylesheet" />
+  </head>
+  <style>
+    .font{
+    font-family: 'Kantumruy Pro', sans-serif;
+    }
+    body {
+     
+      background: #f2f2f2;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+    .login-container {
+      background: white;
+      padding: 30px 40px;
+      border-radius: 8px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+      width: 100%;
+      max-width: 400px;
+    }
+
+    /* Login Form */
+    .login-form h2 {
+      text-align: center;
+      margin-bottom: 25px;
+      color: #333;
+    }
+
+    .login-form label {
+      display: block;
+      margin-bottom: 5px;
+      color: #555;
+      font-size: 14px;
+    }
+
+    .login-form input {
+      width: 100%;
+      padding: 12px 10px;
+      margin-bottom: 20px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      font-size: 14px;
+    }
+
+    .login-form input:focus {
+      border-color: #ff5722;
+      outline: none;
+    }
+
+    /* Button */
+    .login-form button {
+      width: 100%;
+      padding: 12px;
+      background-color: #ff5722;
+      color: white;
+      font-size: 16px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .login-form button:hover {
+      background-color: #e64a19;
+    }
+
+    /* Signup Text */
+    .signup-text {
+      text-align: center;
+      margin-top: 15px;
+      font-size: 14px;
+      color: #555;
+    }
+
+    .signup-text a {
+      color: #28a745;
+      text-decoration: none;
+    }
+
+    .signup-text a:hover {
+      text-decoration: underline;
+    }
+
+    /* Responsive */
+    @media (max-width: 480px) {
+      .login-container {
+        padding: 20px;
+      }
+    }
+  </style>
+  <body style="font-family: 'Kantumruy Pro', sans-serif;">
+    <div class="login-container">
+      <form class="login-form" action="indexkh.html">
+        <h2 class="font">ចូលទៅគណនីរបស់អ្នក។</h2>
+
+        <label class="font"  for="email">អ៊ីមែល</label>
+        <input class="font" type="email" id="email" placeholder="បញ្ចូលអ៊ីមែល" />
+
+        <label class="font" for="password">ពាក្យសម្ងាត់</label>
+        <input class="font" type="password" id="password" placeholder="បញ្ចូលពាក្យសម្ងាត់" />
+
+        <button class="font" type="submit">ចូលទៅគណនីរបស់អ្នក។</button>
+
+        <p class="font signup-text">
+          មិនមានគណនីមែនទេ? <a class="font" href="Registerkh.html">ចុះឈ្មោះ</a>
+        </p>
+      </form>
+    </div>
+  </body>
+</html>
